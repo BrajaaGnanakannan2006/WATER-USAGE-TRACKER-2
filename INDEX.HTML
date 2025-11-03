@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Water Usage Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Water Usage Tracker</h1>
+    <label for="usageInput">Enter water used (liters):</label>
+    <input type="number" id="usageInput" placeholder="e.g. 25" />
+    <button onclick="addUsage()">Add</button>
+
+    <div class="summary">
+      <p>Total Usage: <span id="totalUsage">0</span> L</p>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p>Goal: 200 L/day</p>
+    </div>
+
+    <ul id="usageList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
